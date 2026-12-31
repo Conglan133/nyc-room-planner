@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>NYC Apartment 3D Room Planner · Try Furniture Before You Buy</title>
+    <script type="module" crossorigin src="./assets/index-CEmmPEib.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DUkvO618.css">
+  </head>
+  <body>
+    <div id="canvas-wrap"></div>
+
+    <!-- Minimal top-left room badge -->
+    <div class="top-badge">
+      <span class="dot"></span>
+      <span id="badge-title">NYC Bedroom · 11'0" × 13'0" (143 sq ft)</span>
+      <button id="btn-lang" class="mini-pill">中文</button>
+    </div>
+
+    <!-- Selected furniture floating toolbar (when user clicks an added item) -->
+    <div id="item-toolbar" class="item-toolbar hidden">
+      <span id="sel-name">Billy Bookcase</span>
+      <button id="btn-rot-left" title="Rotate -45°">↺</button>
+      <button id="btn-rot-right" title="Rotate +45°">↻</button>
+      <button id="btn-del-item" class="danger" title="Remove">✕</button>
+    </div>
+
+    <!-- Right Apple-Style "+ Add" Furniture Catalog & Budget Drawer -->
+    <aside id="add-drawer" class="add-drawer hidden">
+      <div class="drawer-head">
+        <div>
+          <div class="drawer-title" data-i18n="addTitle">Add</div>
+          <div class="drawer-sub" data-i18n="addSub">Click a piece to drop &amp; drag in room</div>
+        </div>
+        <button id="btn-close-drawer" class="icon-close">✕</button>
+      </div>
+      <div class="catalog-grid" id="catalog-grid"></div>
+      <div class="budget-bar">
+        <div class="budget-list" id="budget-count">0 new pieces added</div>
+        <div class="budget-total" id="budget-total">$0 left to buy</div>
+      </div>
+    </aside>
+
+    <!-- Bottom Minimal White Pill Dock (inspired by @arifaulakh Apple aesthetic) -->
+    <nav class="bottom-dock">
+      <div class="dock-seg" id="view-switch">
+        <button class="dock-btn" data-view="above" data-i18n="vAbove">Above</button>
+        <button class="dock-btn active" data-view="outside" data-i18n="vOutside">Outside</button>
+        <button class="dock-btn" data-view="inside" data-i18n="vInside">Inside</button>
+      </div>
+      <div class="dock-div"></div>
+      <button id="btn-night" class="dock-icon" title="Toggle Day / Night">🌙</button>
+      <button id="btn-reset" class="dock-icon" title="Reset Camera">↺</button>
+      <button id="btn-share" class="dock-btn" data-i18n="vShare">📸 Save</button>
+      <button id="btn-add" class="dock-add" data-i18n="vAdd">+ Add</button>
+    </nav>
+
+    <div id="toast">📸 Snapshot Saved</div>
+
+  </body>
+</html>
